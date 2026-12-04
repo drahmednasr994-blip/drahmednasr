@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عيادة دار السلام البيطرية - دكتور أحمد نصر | Pet Lovers Clinic</title>
+    <meta name="description" content="عيادة دار السلام البيطرية - دكتور أحمد نصر توفيق (Pet Lovers Clinic). رعاية بيطرية متكاملة للحيوانات الأليفة في دار السلام، القاهرة منذ 2006.">
+    
+    <!-- تحميل Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- تحميل خطوط عربية حديثة (Cairo & Tajawal) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- أيقونات Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Tajawal', 'sans-serif'],
+                        heading: ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        teal: {
+                            850: '#114242',
+                            950: '#082929',
+                        },
+                        cream: {
+                            50: '#fdfcf9',
+                            100: '#f8f5ee',
+                            200: '#efe9da',
+                        },
+                        amber: {
+                            450: '#f59e0b',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: #fdfcf9;
+            color: #1e293b;
+        }
+        h1, h2, h3, h4, .font-heading {
+            font-family: 'Cairo', sans-serif;
+        }
+        /* خلفية نقش كفوف خفيف */
+        .paw-bg {
+            background-image: radial-gradient(rgba(15, 118, 110, 0.06) 1.5px, transparent 1.5px);
+            background-size: 28px 28px;
+        }
+        /* تأثير الرفع للبطاقات */
+        .service-card {
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        .service-card:hover {
+            transform: translateY(-6px);
+        }
+        /* حركة طفو هادئة للشعار */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+        .animate-float {
+            animation: floatSlow 4s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-teal-700 selection:text-white">
+
+    <!-- الشريط العلوي السريع للتواصل -->
+    <div class="bg-teal-950 text-cream-100 text-xs sm:text-sm py-2 px-4 border-b border-teal-800">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center gap-4">
+                <span class="flex items-center gap-1.5">
+                    <i class="fa-solid fa-location-dot text-amber-400"></i>
+                    <span>٤٢ شارع الهدى، دار السلام، القاهرة</span>
+                </span>
+                <span class="hidden md:flex items-center gap-1.5">
+                    <i class="fa-regular fa-clock text-amber-400"></i>
+                    <span>يومياً: ١١:٣٠ ص – ٩:٠٠ م</span>
+                </span>
+            </div>
+            <div class="flex items-center gap-3 mr-auto sm:mr-0">
+                <a href="tel:01114366426" class="hover:text-amber-400 transition flex items-center gap-1 font-bold" dir="ltr">
+                    <i class="fa-solid fa-phone text-amber-400 text-xs"></i>
+                    <span>0111 436 6426</span>
+                </a>
+                <span class="text-teal-700">|</span>
+                <a href="https://www.facebook.com/share/1CEtLcjNyu/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="فيسبوك" class="hover:text-amber-400 transition">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="https://instagram.com/drahmed.vet.2007" target="_blank" rel="noopener noreferrer" aria-label="انستجرام" class="hover:text-amber-400 transition">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="mailto:drahmednasr994@gmail.com" aria-label="البريد الإلكتروني" class="hover:text-amber-400 transition">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- القائمة الرئيسية المثبتة (Sticky Navbar) -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-cream-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- الشعار المخصص للعيادة (Custom SVG Logo) -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-teal-700 to-teal-900 p-2 shadow-md group-hover:scale-105 transition flex items-center justify-center shrink-0 border-2 border-amber-400/50">
+                        <!-- شعار Pet Lovers Clinic SVG -->
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                            <!-- قلب خارجي -->
+                            <path d="M32 56C32 56 8 41.2 8 22.5C8 14.5 14.2 8 22 8C26.5 8 30.5 10.2 32 13.5C33.5 10.2 37.5 8 42 8C49.8 8 56 14.5 56 22.5C56 41.2 32 56 32 56Z" fill="#0f766e" stroke="#fbbf24" stroke-width="3"/>
+                            <!-- كف حيوان أليف داخل القلب -->
+                            <ellipse cx="32" cy="36" rx="7.5" ry="6" fill="#fef3c7"/>
+                            <circle cx="22.5" cy="27.5" r="3.2" fill="#fbbf24"/>
+                            <circle cx="28.5" cy="22.5" r="3.2" fill="#fbbf24"/>
+                            <circle cx="35.5" cy="22.5" r="3.2" fill="#fbbf24"/>
+                            <circle cx="41.5" cy="27.5" r="3.2" fill="#fbbf24"/>
+                            <!-- علامة صليب طبي صغير -->
+                            <path d="M32 33V39M29 36H35" stroke="#0f766e" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block font-heading font-extrabold text-base sm:text-lg text-teal-900 leading-tight">عيادة دار السلام البيطرية</span>
+                        <span class="block text-xs sm:text-sm font-bold text-amber-600">د. أحمد نصر | Pet Lovers Clinic</span>
+                    </div>
+                </a>
+
+                <!-- روابط التنقل للشاشات الكبيرة -->
+                <nav class="hidden lg:flex items-center gap-7 font-bold text-slate-700">
+                    <a href="#home" class="hover:text-teal-700 transition">الرئيسية</a>
+                    <a href="#services" class="hover:text-teal-700 transition">خدماتنا البيطرية</a>
+                    <a href="#about" class="hover:text-teal-700 transition">عن د. أحمد نصر</a>
+                    <a href="#booking" class="hover:text-teal-700 transition">حجز موعد</a>
+                    <a href="#contact" class="hover:text-teal-700 transition">تواصل وموقعنا</a>
+                </nav>
+
+                <!-- أزرار الإجراء السريع -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <a href="#booking" class="bg-teal-700 hover:bg-teal-800 text-white font-heading font-bold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-xl shadow-md shadow-teal-900/15 transition flex items-center gap-2">
+                        <i class="fa-regular fa-calendar-check text-amber-300"></i>
+                        <span>احجز موعدك الآن</span>
+                    </a>
+                    <!-- زر قائمة الموبايل -->
+                    <button id="mobileMenuBtn" aria-label="القائمة" class="lg:hidden p-2.5 rounded-xl bg-cream-100 text-teal-900 hover:bg-cream-200 transition">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- قائمة الموبايل المنسدلة -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-cream-200 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+            <a href="#home" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-lg font-bold text-slate-700 hover:bg-teal-50 hover:text-teal-800">الرئيسية</a>
+            <a href="#services" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-lg font-bold text-slate-700 hover:bg-teal-50 hover:text-teal-800">خدماتنا البيطرية</a>
+            <a href="#about" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-lg font-bold text-slate-700 hover:bg-teal-50 hover:text-teal-800">عن د. أحمد نصر</a>
+            <a href="#booking" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-lg font-bold text-slate-700 hover:bg-teal-50 hover:text-teal-800">حجز موعد</a>
+            <a href="#contact" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-lg font-bold text-slate-700 hover:bg-teal-50 hover:text-teal-800">تواصل وموقعنا</a>
+        </div>
+    </header>
+
+    <!-- القسم الترحيبي الرئيسي (Hero Section) -->
+    <section id="home" class="relative overflow-hidden paw-bg pt-10 pb-16 sm:pt-16 sm:pb-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                
+                <!-- النص الترحيبي والأزرار -->
+                <div class="lg:col-span-7 text-center lg:text-right space-y-6">
+                    <div class="inline-flex items-center gap-2 bg-amber-100/80 border border-amber-300/60 text-amber-900 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold">
+                        <i class="fa-solid fa-award text-amber-600"></i>
+                        <span>خبرة بيطرية موثوقة في دار السلام والقاهرة منذ ٢٠٠٦</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-teal-950 leading-tight">
+                        رعاية بيطرية متكاملة بحب وأمان لـ 
+                        <span class="text-teal-700 underline decoration-amber-400 decoration-4 underline-offset-8">أليفك الغالي</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        مرحباً بكم في <strong>عيادة دار السلام البيطرية (Pet Lovers Clinic)</strong> بإشراف <strong>د. أحمد نصر توفيق</strong>. نقدم أحدث خدمات الكشف، التطعيمات، الجراحة، السونار، والرعاية الشاملة للقطط والكلاب والحيوانات الأليفة.
+                    </p>
+
+                    <!-- أزرار التواصل المباشر -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
+                        <a href="https://wa.me/201114366426?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D8%A3%D8%AD%D9%85%D8%AF%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B2%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%A7%D9%84%D8%A8%D9%8A%D8%B7%D8%B1%D9%8A%D8%A9" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-700 text-white font-heading font-bold px-7 py-4 rounded-2xl shadow-lg shadow-emerald-600/25 transition flex items-center justify-center gap-2.5 text-base">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i>
+                            <span>تواصل واتساب مباشر</span>
+                        </a>
+
+                        <a href="tel:01114366426" class="w-full sm:w-auto bg-white hover:bg-cream-100 text-teal-900 border-2 border-teal-800/20 font-heading font-bold px-7 py-4 rounded-2xl shadow-sm transition flex items-center justify-center gap-2.5 text-base">
+                            <i class="fa-solid fa-phone-volume text-amber-600 text-lg"></i>
+                            <span dir="ltr">0111 436 6426</span>
+                        </a>
+                    </div>
+
+                    <!-- شريط المميزات السريعة -->
+                    <div class="grid grid-cols-3 gap-3 pt-4 max-w-lg mx-auto lg:mx-0">
+                        <div class="bg-white/80 rounded-2xl p-3 border border-cream-200 text-center">
+                            <span class="block font-heading font-black text-xl sm:text-2xl text-teal-700">+18</span>
+                            <span class="text-xs text-slate-500 font-bold">سنة خبرة</span>
+                        </div>
+                        <div class="bg-white/80 rounded-2xl p-3 border border-cream-200 text-center">
+                            <span class="block font-heading font-black text-xl sm:text-2xl text-amber-600">100%</span>
+                            <span class="text-xs text-slate-500 font-bold">رعاية وأمان</span>
+                        </div>
+                        <div class="bg-white/80 rounded-2xl p-3 border border-cream-200 text-center">
+                            <span class="block font-heading font-black text-xl sm:text-2xl text-teal-700">يومياً</span>
+                            <span class="text-xs text-slate-500 font-bold">١١:٣٠ ص - ٩ م</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- بطاقة العرض البصرية للعيادة والشعار -->
+                <div class="lg:col-span-5">
+                    <div class="relative bg-gradient-to-br from-teal-800 via-teal-900 to-teal-950 rounded-3xl p-7 sm:p-9 text-white shadow-2xl border-4 border-amber-400/30 animate-float">
+                        <!-- شارة Pet Lovers -->
+                        <div class="flex justify-between items-start mb-6">
+                            <span class="bg-amber-400 text-teal-950 font-heading font-extrabold text-xs px-3.5 py-1.5 rounded-full uppercase tracking-wider">
+                                Pet Lovers Clinic
+                            </span>
+                            <div class="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center text-amber-300 text-2xl">
+                                <i class="fa-solid fa-stethoscope"></i>
+                            </div>
+                        </div>
+
+                        <!-- الشعار الكبير داخل البطاقة -->
+                        <div class="flex flex-col items-center text-center my-4">
+                            <div class="w-28 h-28 rounded-3xl bg-teal-700/60 p-4 border-2 border-amber-400/60 shadow-inner mb-4">
+                                <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                                    <path d="M32 56C32 56 8 41.2 8 22.5C8 14.5 14.2 8 22 8C26.5 8 30.5 10.2 32 13.5C33.5 10.2 37.5 8 42 8C49.8 8 56 14.5 56 22.5C56 41.2 32 56 32 56Z" fill="#115e59" stroke="#fbbf24" stroke-width="3"/>
+                                    <ellipse cx="32" cy="36" rx="7.5" ry="6" fill="#fef3c7"/>
+                                    <circle cx="22.5" cy="27.5" r="3.2" fill="#fbbf24"/>
+                                    <circle cx="28.5" cy="22.5" r="3.2" fill="#fbbf24"/>
+                                    <circle cx="35.5" cy="22.5" r="3.2" fill="#fbbf24"/>
+                                    <circle cx="41.5" cy="27.5" r="3.2" fill="#fbbf24"/>
+                                    <path d="M32 33V39M29 36H35" stroke="#0f766e" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <h2 class="font-heading font-black text-2xl text-white">عيادة دار السلام البيطرية</h2>
+                            <p class="text-amber-300 font-bold text-base mt-1">دكتور أحمد نصر توفيق</p>
+                            <p class="text-teal-200 text-xs mt-1">طب وجراحة الحيوانات الأليفة</p>
+                        </div>
+
+                        <!-- تفاصيل سريعة -->
+                        <div class="mt-6 pt-5 border-t border-teal-700/70 space-y-3 text-sm">
+                            <div class="flex items-center gap-3">
+                                <i class="fa-solid fa-location-dot text-amber-400 w-4 text-center"></i>
+                                <span class="text-cream-100">٤٢ شارع الهدى، دار السلام، القاهرة</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fa-regular fa-clock text-amber-400 w-4 text-center"></i>
+                                <span class="text-cream-100">يومياً من ١١:٣٠ صباحاً حتى ٩:٠٠ مساءً</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fa-solid fa-envelope text-amber-400 w-4 text-center"></i>
+                                <a href="mailto:drahmednasr994@gmail.com" class="text-cream-100 hover:text-amber-300 transition truncate" dir="ltr">drahmednasr994@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <!-- روابط السوشيال داخل البطاقة -->
+                        <div class="mt-6 flex items-center justify-center gap-3">
+                            <a href="https://www.facebook.com/share/1CEtLcjNyu/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="flex-1 bg-blue-600 hover:bg-blue-700 text-white py-2.5 px-3 rounded-xl font-bold text-xs flex items-center justify-center gap-2 transition">
+                                <i class="fa-brands fa-facebook text-base"></i>
+                                <span>صفحة الفيسبوك</span>
+                            </a>
+                            <a href="https://instagram.com/drahmed.vet.2007" target="_blank" rel="noopener noreferrer" class="flex-1 bg-gradient-to-r from-purple-600 to-pink-600 hover:opacity-95 text-white py-2.5 px-3 rounded-xl font-bold text-xs flex items-center justify-center gap-2 transition">
+                                <i class="fa-brands fa-instagram text-base"></i>
+                                <span>انستجرام</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات البيطرية (Services Section) -->
+    <section id="services" class="py-16 sm:py-24 bg-white border-t border-cream-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-amber-600 font-heading font-extrabold text-sm tracking-wider uppercase">رعاية طبية شاملة</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-teal-950 mt-2">خدمات عيادة دار السلام البيطرية</h2>
+                <p class="text-slate-600 mt-3 text-base sm:text-lg">نحرص على توفير كافة الخدمات التشخيصية والعلاجية والوقائية بأحدث الأجهزة الطبية وبأعلى درجات الرفق بالحيوان.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                <!-- خدمة 1 -->
+                <div class="service-card bg-cream-50 rounded-3xl p-7 border border-cream-200 shadow-sm hover:shadow-xl hover:border-teal-600/30">
+                    <div class="w-14 h-14 rounded-2xl bg-teal-700 text-amber-300 flex items-center justify-center text-2xl mb-5 shadow-md">
+                        <i class="fa-solid fa-stethoscope"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-teal-950 mb-2">الكشف والتشخيص الدقيق</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">فحص سريري شامل للقطط والكلاب، وتشخيص الأمراض الباطنية والجلدية والتنفسية ووضع خطط علاجية دقيقة تناسب كل حالة.</p>
+                </div>
+
+                <!-- خدمة 2 -->
+                <div class="service-card bg-cream-50 rounded-3xl p-7 border border-cream-200 shadow-sm hover:shadow-xl hover:border-teal-600/30">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-500 text-white flex items-center justify-center text-2xl mb-5 shadow-md">
+                        <i class="fa-solid fa-syringe"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-teal-950 mb-2">التطعيمات الدورية والوقاية</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">توفير جميع التطعيمات المعتمدة (الثلاثي، الرباعي، الثماني، السعار) مع برامج متابعة دورية لمكافحة الديدان والحشرات واستخراج الشهادات الصحية.</p>
+                </div>
+
+                <!-- خدمة 3 -->
+                <div class="service-card bg-cream-50 rounded-3xl p-7 border border-cream-200 shadow-sm hover:shadow-xl hover:border-teal-600/30">
+                    <div class="w-14 h-14 rounded-2xl bg-teal-700 text-amber-300 flex items-center justify-center text-2xl mb-5 shadow-md">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-teal-950 mb-2">الجراحة العامة وجراحة العظام</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">إجراء العمليات الجراحية الدقيقة، عمليات التعقيم، وجراحات العظام والكسور تحت تخدير آمن ومتابعة مستمرة بعد الجراحة.</p>
+                </div>
+
+                <!-- خدمة 4 -->
+                <div class="service-card bg-cream-50 rounded-3xl p-7 border border-cream-200 shadow-sm hover:shadow-xl hover:border-teal-600/30">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-500 text-white flex items-center justify-center text-2xl mb-5 shadow-md">
+                        <i class="fa-solid fa-microscope"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-teal-950 mb-2">السونار والتحاليل الطبية</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">فحص بالموجات فوق الصوتية (السونار) لمتابعة الحمل وتشخيص أمراض البطن، بالإضافة إلى التحاليل المعملية الشاملة لضمان سرعة التشخيص.</p>
+                </div>
+
+                <!-- خدمة 5 -->
+                <div class="service-card bg-cream-50 rounded-3xl p-7 border border-cream-200 shadow-sm hover:shadow-xl hover:border-teal-600/30">
+                    <div class="w-14 h-14 rounded-2xl bg-teal-700 text-amber-300 flex items-center justify-center text-2xl mb-5 shadow-md">
+                        <i class="fa-solid fa-scissors"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-teal-950 mb-2">العناية والنظافة والتجميل</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">خدمات قص الشعر والأظافر، تنظيف الأذن، والاستحمام الطبي والعلاجي للحفاظ على صحة ونظافة وجمال أليفك.</p>
+                </div>
+
+                <!-- خدمة 6 -->
+                <div class="service-card bg-cream-50 rounded-3xl p-7 border border-cream-200 shadow-sm hover:shadow-xl hover:border-teal-600/30">
+                    <div class="w-14 h-14 rounded-2xl bg-rose-600 text-white flex items-center justify-center text-2xl mb-5 shadow-md">
+                        <i class="fa-solid fa-truck-medical"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-teal-950 mb-2">استشارات التغذية والطوارئ</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">تقديم استشارات التغذية السليمة لكل مرحلة عمرية، والتعامل السريع مع حالات الطوارئ والتسمم والإصابات المفاجئة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم عن الدكتور والعيادة (About Section) -->
+    <section id="about" class="py-16 sm:py-24 bg-cream-100/70 paw-bg border-t border-cream-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl p-8 sm:p-12 shadow-lg border border-cream-200 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-5 flex flex-col items-center text-center">
+                    <div class="w-48 h-48 sm:w-56 sm:h-56 rounded-full bg-gradient-to-tr from-teal-800 to-teal-600 p-2 shadow-xl relative">
+                        <div class="w-full h-full rounded-full bg-cream-50 flex flex-col items-center justify-center p-4">
+                            <i class="fa-solid fa-user-doctor text-6xl sm:text-7xl text-teal-800 mb-2"></i>
+                            <span class="font-heading font-extrabold text-teal-950 text-sm">د. أحمد نصر توفيق</span>
+                            <span class="text-xs text-amber-600 font-bold">طبيب وجراح بيطري</span>
+                        </div>
+                        <div class="absolute -bottom-2 bg-amber-500 text-white font-heading font-extrabold text-xs px-4 py-1.5 rounded-full shadow-md">
+                            منذ عام ٢٠٠٦
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 space-y-5 text-center lg:text-right">
+                    <span class="text-teal-700 font-heading font-extrabold text-sm">لماذا تختار عيادة دار السلام البيطرية؟</span>
+                    <h2 class="text-2xl sm:text-4xl font-black text-teal-950">خبرة تمتد لأكثر من ١٨ عاماً في خدمة محبي الحيوانات الأليفة</h2>
+                    <p class="text-slate-600 leading-relaxed text-base">
+                        تأسست <strong>عيادة دار السلام البيطرية (Pet Lovers Clinic)</strong> بقيادة <strong>دكتور أحمد نصر توفيق</strong> لتكون الملاذ الآمن لكل مربي الحيوانات الأليفة في منطقة دار السلام والقاهرة الكبرى. منذ عام ٢٠٠٦ ونحن نجمع بين الخبرة العلمية الطويلة والتعامل الإنساني الرحيم مع كل حالة.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 text-right">
+                        <div class="flex items-start gap-3 bg-cream-50 p-3.5 rounded-2xl border border-cream-200">
+                            <i class="fa-solid fa-circle-check text-teal-600 text-lg mt-0.5"></i>
+                            <div>
+                                <h4 class="font-bold text-teal-950 text-sm">تشخيص دقيق وأمانة طبية</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">شرح واضح لحالة أليفك وخطة العلاج المناسبة.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 bg-cream-50 p-3.5 rounded-2xl border border-cream-200">
+                            <i class="fa-solid fa-circle-check text-teal-600 text-lg mt-0.5"></i>
+                            <div>
+                                <h4 class="font-bold text-teal-950 text-sm">تعقيم ونظافة فائقة</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">التزام تام بأعلى معايير التعقيم لحماية الحيوانات.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 bg-cream-50 p-3.5 rounded-2xl border border-cream-200">
+                            <i class="fa-solid fa-circle-check text-teal-600 text-lg mt-0.5"></i>
+                            <div>
+                                <h4 class="font-bold text-teal-950 text-sm">متابعة مستمرة للحالات</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">تواصل دائم مع المربي للاطمئنان على تعافي الأليف.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 bg-cream-50 p-3.5 rounded-2xl border border-cream-200">
+                            <i class="fa-solid fa-circle-check text-teal-600 text-lg mt-0.5"></i>
+                            <div>
+                                <h4 class="font-bold text-teal-950 text-sm">موقع مركزي وسهل الوصول</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">٤٢ شارع الهدى، دار السلام، القاهرة.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم حجز المواعيد التفاعلي (Booking Form Section) -->
+    <section id="booking" class="py-16 sm:py-24 bg-white border-t border-cream-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <span class="text-amber-600 font-heading font-extrabold text-sm">حجز سريع ومباشر</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-teal-950 mt-2">احجز موعدك في العيادة</h2>
+                <p class="text-slate-600 mt-2">املأ البيانات التالية وأرسل طلب الحجز مباشرة إلى <strong>د. أحمد نصر</strong> عبر الواتساب أو البريد الإلكتروني الرسمي للعيادة.</p>
+            </div>
+
+            <div class="bg-cream-50 rounded-3xl p-6 sm:p-10 border border-cream-200 shadow-xl">
+                <form id="appointmentForm" class="space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <!-- الاسم -->
+                        <div>
+                            <label for="ownerName" class="block text-sm font-bold text-teal-950 mb-1.5">اسم المربي <span class="text-rose-500">*</span></label>
+                            <input type="text" id="ownerName" required placeholder="أدخل اسمك الكريم" class="w-full bg-white border border-slate-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-teal-600 transition">
+                        </div>
+
+                        <!-- رقم الهاتف -->
+                        <div>
+                            <label for="ownerPhone" class="block text-sm font-bold text-teal-950 mb-1.5">رقم الهاتف / الواتساب <span class="text-rose-500">*</span></label>
+                            <input type="tel" id="ownerPhone" required placeholder="مثال: 010xxxxxxxx" class="w-full bg-white border border-slate-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-teal-600 transition">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+                        <!-- نوع الحيوان الأليف -->
+                        <div>
+                            <label for="petType" class="block text-sm font-bold text-teal-950 mb-1.5">نوع الحيوان الأليف</label>
+                            <select id="petType" class="w-full bg-white border border-slate-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-teal-600 transition">
+                                <option value="قطة">قطة (Cat)</option>
+                                <option value="كلب">كلب (Dog)</option>
+                                <option value="طائر">طائر / عصافير</option>
+                                <option value="أرنب / هامستر">أرنب / هامستر</option>
+                                <option value="أخرى">حيوان أليف آخر</option>
+                            </select>
+                        </div>
+
+                        <!-- الخدمة المطلوبة -->
+                        <div>
+                            <label for="serviceType" class="block text-sm font-bold text-teal-950 mb-1.5">الخدمة المطلوبة</label>
+                            <select id="serviceType" class="w-full bg-white border border-slate-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-teal-600 transition">
+                                <option value="كشف وتشخيص">كشف وتشخيص</option>
+                                <option value="تطعيمات دورية">تطعيمات دورية</option>
+                                <option value="جراحة عامة / تعقيم">جراحة عامة / تعقيم</option>
+                                <option value="سونار وتحاليل">سونار وتحاليل</option>
+                                <option value="حلاقة وعناية ونظافة">حلاقة وعناية ونظافة</option>
+                                <option value="حالة طارئة">حالة طارئة</option>
+                            </select>
+                        </div>
+
+                        <!-- الموعد المفضل -->
+                        <div>
+                            <label for="preferredDate" class="block text-sm font-bold text-teal-950 mb-1.5">اليوم / الموعد المفضل</label>
+                            <input type="date" id="preferredDate" class="w-full bg-white border border-slate-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-teal-600 transition">
+                        </div>
+                    </div>
+
+                    <!-- ملاحظات إضافية -->
+                    <div>
+                        <label for="notes" class="block text-sm font-bold text-teal-950 mb-1.5">وصف الحالة أو ملاحظات إضافية (اختياري)</label>
+                        <textarea id="notes" rows="3" placeholder="اكتب أي أعراض تظهر على أليفك أو استفسارك..." class="w-full bg-white border border-slate-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-teal-600 transition"></textarea>
+                    </div>
+
+                    <!-- أزرار الإرسال (واتساب أو بريد جوجل) -->
+                    <div class="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <button type="button" onclick="submitBooking('whatsapp')" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-heading font-bold py-4 px-6 rounded-2xl shadow-lg shadow-emerald-600/20 transition flex items-center justify-center gap-2.5">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>تأكيد الحجز عبر واتساب</span>
+                        </button>
+
+                        <button type="button" onclick="submitBooking('email')" class="w-full bg-teal-800 hover:bg-teal-900 text-white font-heading font-bold py-4 px-6 rounded-2xl shadow-lg shadow-teal-900/20 transition flex items-center justify-center gap-2.5">
+                            <i class="fa-solid fa-envelope text-amber-300 text-lg"></i>
+                            <span>إرسال الحجز إلى إيميل الدكتور</span>
+                        </button>
+                    </div>
+                    <p class="text-center text-xs text-slate-500">
+                        يتم إرسال الحجوزات مباشرة إلى بريد الدكتور: <span class="font-bold text-teal-800" dir="ltr">drahmednasr994@gmail.com</span> أو رقم واتساب العيادة <span class="font-bold text-teal-800" dir="ltr">01114366426</span>
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التواصل والموقع الجغرافي (Contact & Location Section) -->
+    <section id="contact" class="py-16 sm:py-24 bg-teal-950 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                
+                <!-- معلومات الاتصال والروابط -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div>
+                        <span class="text-amber-400 font-heading font-extrabold text-sm">نحن في انتظاركم</span>
+                        <h2 class="text-3xl sm:text-4xl font-black text-white mt-1">تواصل معنا وقم بزيارتنا</h2>
+                        <p class="text-teal-200 mt-2 text-sm sm:text-base">يسعدنا استقبالكم واستقبال أليفكم في عيادة دار السلام البيطرية - دكتور أحمد نصر.</p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <!-- العنوان -->
+                        <div class="flex items-start gap-4 bg-teal-900/60 p-4 rounded-2xl border border-teal-800">
+                            <div class="w-11 h-11 rounded-xl bg-amber-400/20 text-amber-400 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white text-base">عنوان العيادة</h4>
+                                <p class="text-teal-100 text-sm mt-0.5">٤٢ شارع الهدى، دار السلام، القاهرة، مصر</p>
+                                <a href="https://www.google.com/maps/search/?api=1&query=42+El-Hoda+Street,+Dar+El-Salam,+Cairo" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-amber-400 hover:text-amber-300 text-xs font-bold mt-2 underline">
+                                    <span>افتح الموقع على خرائط جوجل (Google Maps)</span>
+                                    <i class="fa-solid fa-arrow-up-left-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- الهاتف والواتساب -->
+                        <div class="flex items-start gap-4 bg-teal-900/60 p-4 rounded-2xl border border-teal-800">
+                            <div class="w-11 h-11 rounded-xl bg-emerald-400/20 text-emerald-400 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white text-base">الهاتف والواتساب</h4>
+                                <a href="tel:01114366426" class="text-teal-100 hover:text-amber-300 text-base font-bold mt-0.5 block" dir="ltr">0111 436 6426</a>
+                            </div>
+                        </div>
+
+                        <!-- البريد الإلكتروني جوجل -->
+                        <div class="flex items-start gap-4 bg-teal-900/60 p-4 rounded-2xl border border-teal-800">
+                            <div class="w-11 h-11 rounded-xl bg-rose-400/20 text-rose-300 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="overflow-hidden">
+                                <h4 class="font-bold text-white text-base">البريد الإلكتروني الرسمي (Gmail)</h4>
+                                <a href="mailto:drahmednasr994@gmail.com" class="text-teal-100 hover:text-amber-300 text-sm font-bold mt-0.5 block truncate" dir="ltr">drahmednasr994@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <!-- مواعيد العمل -->
+                        <div class="flex items-start gap-4 bg-teal-900/60 p-4 rounded-2xl border border-teal-800">
+                            <div class="w-11 h-11 rounded-xl bg-amber-400/20 text-amber-400 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-regular fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white text-base">مواعيد العمل</h4>
+                                <p class="text-teal-100 text-sm mt-0.5">يومياً من الساعة ١١:٣٠ صباحاً حتى ٩:٠٠ مساءً</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- أزرار منصات التواصل الاجتماعي البارزة -->
+                    <div class="pt-2 flex flex-wrap gap-3">
+                        <a href="https://www.facebook.com/share/1CEtLcjNyu/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="flex-1 min-w-[200px] bg-blue-600 hover:bg-blue-700 text-white font-heading font-bold py-3.5 px-5 rounded-2xl shadow-lg transition flex items-center justify-center gap-2.5">
+                            <i class="fa-brands fa-facebook text-xl"></i>
+                            <span>تابعنا على فيسبوك</span>
+                        </a>
+                        <a href="https://instagram.com/drahmed.vet.2007" target="_blank" rel="noopener noreferrer" class="flex-1 min-w-[200px] bg-gradient-to-r from-purple-600 via-pink-600 to-amber-500 hover:opacity-95 text-white font-heading font-bold py-3.5 px-5 rounded-2xl shadow-lg transition flex items-center justify-center gap-2.5">
+                            <i class="fa-brands fa-instagram text-xl"></i>
+                            <span dir="ltr">@drahmed.vet.2007</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- بطاقة الخريطة التفاعلية -->
+                <div class="lg:col-span-6">
+                    <div class="bg-teal-900 rounded-3xl p-3 border-2 border-teal-700/80 shadow-2xl overflow-hidden">
+                        <div class="relative w-full h-80 sm:h-96 rounded-2xl overflow-hidden bg-teal-800">
+                            <iframe 
+                                title="موقع عيادة دار السلام البيطرية - 42 شارع الهدى دار السلام القاهرة"
+                                src="https://maps.google.com/maps?q=Dar%20El-Salam,%20Cairo,%20Egypt&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                                class="w-full h-full border-0"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                        <div class="p-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+                            <div class="text-center sm:text-right">
+                                <p class="font-bold text-white text-sm">٤٢ شارع الهدى - دار السلام - القاهرة</p>
+                                <p class="text-xs text-teal-300">عيادة دار السلام البيطرية - د. أحمد نصر</p>
+                            </div>
+                            <a href="https://www.google.com/maps/search/?api=1&query=42+El-Hoda+Street,+Dar+El-Salam,+Cairo" target="_blank" rel="noopener noreferrer" class="bg-amber-400 hover:bg-amber-300 text-teal-950 font-heading font-extrabold text-xs px-4 py-2.5 rounded-xl transition flex items-center gap-2 shrink-0">
+                                <i class="fa-solid fa-diamond-turn-right"></i>
+                                <span>الحصول على الاتجاهات</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل (Footer) -->
+    <footer class="bg-slate-950 text-slate-400 py-10 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-3 text-center md:text-right">
+                <div class="w-10 h-10 rounded-xl bg-teal-800 p-1.5 flex items-center justify-center border border-amber-400/40 shrink-0">
+                    <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                        <path d="M32 56C32 56 8 41.2 8 22.5C8 14.5 14.2 8 22 8C26.5 8 30.5 10.2 32 13.5C33.5 10.2 37.5 8 42 8C49.8 8 56 14.5 56 22.5C56 41.2 32 56 32 56Z" fill="#0f766e" stroke="#fbbf24" stroke-width="3"/>
+                        <ellipse cx="32" cy="36" rx="7.5" ry="6" fill="#fef3c7"/>
+                        <circle cx="22.5" cy="27.5" r="3.2" fill="#fbbf24"/>
+                        <circle cx="28.5" cy="22.5" r="3.2" fill="#fbbf24"/>
+                        <circle cx="35.5" cy="22.5" r="3.2" fill="#fbbf24"/>
+                        <circle cx="41.5" cy="27.5" r="3.2" fill="#fbbf24"/>
+                    </svg>
+                </div>
+                <div>
+                    <p class="font-heading font-bold text-white text-sm">عيادة دار السلام البيطرية - دكتور أحمد نصر (Pet Lovers Clinic)</p>
+                    <p class="text-xs text-slate-500 mt-0.5">٤٢ شارع الهدى، دار السلام، القاهرة | جميع الحقوق محفوظة © ٢٠٢٦</p>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <a href="https://www.facebook.com/share/1CEtLcjNyu/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="فيسبوك" class="w-10 h-10 rounded-full bg-slate-900 hover:bg-blue-600 text-white flex items-center justify-center transition">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="https://instagram.com/drahmed.vet.2007" target="_blank" rel="noopener noreferrer" aria-label="انستجرام" class="w-10 h-10 rounded-full bg-slate-900 hover:bg-pink-600 text-white flex items-center justify-center transition">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://wa.me/201114366426" target="_blank" rel="noopener noreferrer" aria-label="واتساب" class="w-10 h-10 rounded-full bg-slate-900 hover:bg-emerald-600 text-white flex items-center justify-center transition">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                <a href="mailto:drahmednasr994@gmail.com" aria-label="البريد الإلكتروني" class="w-10 h-10 rounded-full bg-slate-900 hover:bg-amber-500 text-white flex items-center justify-center transition">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- زر واتساب عائم لسهولة الوصول في الموبايل -->
+    <a href="https://wa.me/201114366426?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D8%A3%D8%AD%D9%85%D8%AF%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B2%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%A7%D9%84%D8%A8%D9%8A%D8%B7%D8%B1%D9%8A%D8%A9" target="_blank" rel="noopener noreferrer" aria-label="تواصل واتساب" class="fixed bottom-5 left-5 z-40 w-14 h-14 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-2xl flex items-center justify-center text-3xl transition hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- رسالة تنبيه مخصصة (Toast Message) بدلاً من alert -->
+    <div id="customToast" class="fixed top-24 left-1/2 -translate-x-1/2 z-50 hidden bg-teal-900 text-white px-6 py-3.5 rounded-2xl shadow-2xl border border-amber-400/50 text-sm font-bold flex items-center gap-2.5">
+        <i class="fa-solid fa-circle-exclamation text-amber-400 text-lg"></i>
+        <span id="customToastText">يرجى إدخال الاسم ورقم الهاتف أولاً.</span>
+    </div>
+
+    <script>
+        // التحكم في قائمة الموبايل
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        function closeMobileMenu() {
+            mobileMenu.classList.add('hidden');
+        }
+
+        // إظهار رسالة تنبيه مخصصة
+        function showMessage(text) {
+            const toast = document.getElementById('customToast');
+            document.getElementById('customToastText').textContent = text;
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3500);
+        }
+
+        // إرسال بيانات الحجز عبر الواتساب أو البريد الإلكتروني الرسمي للدكتور
+        function submitBooking(method) {
+            const name = document.getElementById('ownerName').value.trim();
+            const phone = document.getElementById('ownerPhone').value.trim();
+            const petType = document.getElementById('petType').value;
+            const serviceType = document.getElementById('serviceType').value;
+            const date = document.getElementById('preferredDate').value || 'أقرب موعد متاح';
+            const notes = document.getElementById('notes').value.trim() || 'لا توجد ملاحظات إضافية';
+
+            if (!name || !phone) {
+                showMessage('من فضلك أدخل اسمك ورقم هاتفك لتأكيد الحجز.');
+                return;
+            }
+
+            const messageBody = 
+`مرحباً دكتور أحمد نصر (عيادة دار السلام البيطرية - Pet Lovers Clinic)
+أرغب في حجز موعد بالبيانات التالية:
+- الاسم: ${name}
+- رقم الهاتف: ${phone}
+- نوع الحيوان الأليف: ${petType}
+- الخدمة المطلوبة: ${serviceType}
+- الموعد المفضل: ${date}
+- ملاحظات: ${notes}`;
+
+            if (method === 'whatsapp') {
+                const whatsappUrl = `https://wa.me/201114366426?text=${encodeURIComponent(messageBody)}`;
+                window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+            } else if (method === 'email') {
+                const subject = `حجز موعد جديد - عيادة دار السلام البيطرية (${name})`;
+                const mailtoUrl = `mailto:drahmednasr994@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(messageBody)}`;
+                window.location.href = mailtoUrl;
+            }
+        }
+    </script>
+</body>
+</html>
